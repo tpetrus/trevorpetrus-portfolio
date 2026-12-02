@@ -2,7 +2,7 @@
   "name": "trevorpetrus-portfolio-site",
   "private": true,
   "type": "module",
-  "version": "0.23.16",
+  "version": "0.23.17",
   "engines": {
     "node": ">=24"
   },
