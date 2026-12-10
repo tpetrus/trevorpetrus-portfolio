@@ -1,6 +1,6 @@
 {
   "audio-visualizer": {
-    "capturedSha": "426583408eab42252d07a30555f5d8f2f710513c",
+    "capturedSha": "74662681fdc345cb3b9ed61dfbd8d901ce7b8b05",
     "created": "2026-10-12T23:34:12Z",
     "description": "Fun, customizable visualizations for the audio coming through your computer.  Originally intended to be used for DJ sets, but feel free to use it for whatever you'd like.",
     "tech": [
@@ -9,7 +9,7 @@
       "three.js",
       "TypeScript"
     ],
-    "updated": "2026-12-09T00:11:47Z"
+    "updated": "2026-12-10T23:00:58Z"
   },
   "ci-workflows": {
     "created": "2026-10-23T15:03:10Z",
